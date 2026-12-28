@@ -1,0 +1,6 @@
+{
+  "name": "Balloon Pop Master",
+  "description": "A vibrant 3D cartoon-style balloon shooting arcade game with 20 levels, golden bonus balloons, bombs, combos, synthesized audio, and offline PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="62%" r="55%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#FDE047" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redBalloon" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FF8A80"/>
+      <stop offset="28%" stop-color="#FF3B30"/>
+      <stop offset="78%" stop-color="#C62828"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </radialGradient>
+    <radialGradient id="goldBalloon" cx="34%" cy="26%" r="74%">
+      <stop offset="0%" stop-color="#FFFDE7"/>
+      <stop offset="26%" stop-color="#FACC15"/>
+      <stop offset="72%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="256" cy="300" r="240" fill="url(#sun)"/>
+  <!-- Clouds -->
+  <g fill="#FFFFFF" fill-opacity="0.88">
+    <ellipse cx="90" cy="145" rx="70" ry="30"/>
+    <circle cx="65" cy="126" r="32"/>
+    <circle cx="110" cy="122" r="36"/>
+    <ellipse cx="420" cy="120" rx="68" ry="26"/>
+    <circle cx="395" cy="102" r="28"/>
+    <circle cx="436" cy="96" r="34"/>
+    <ellipse cx="105" cy="455" rx="115" ry="44"/>
+    <circle cx="120" cy="422" r="46"/>
+    <ellipse cx="425" cy="462" rx="110" ry="42"/>
+    <circle cx="400" cy="428" r="44"/>
+  </g>
+  <!-- Strings -->
+  <path d="M188 352 Q178 415 212 480" stroke="#7F1D1D" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M322 368 Q335 424 298 486" stroke="#78350F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Gold Balloon -->
+  <g transform="translate(325, 260) rotate(12)">
+    <polygon points="0,104 -14,122 14,122" fill="#D97706"/>
+    <ellipse cx="0" cy="0" rx="88" ry="108" fill="url(#goldBalloon)"/>
+    <ellipse cx="-30" cy="-42" rx="22" ry="34" transform="rotate(-24 -30 -42)" fill="#FFFFFF" fill-opacity="0.58"/>
+    <circle cx="-12" cy="-70" r="8" fill="#FFFFFF" fill-opacity="0.65"/>
+  </g>
+  <!-- Red Balloon -->
+  <g transform="translate(182, 232) rotate(-10)">
+    <polygon points="0,116 -15,134 15,134" fill="#B91C1C"/>
+    <ellipse cx="0" cy="0" rx="100" ry="120" fill="url(#redBalloon)"/>
+    <ellipse cx="-36" cy="-48" rx="24" ry="38" transform="rotate(-24 -36 -48)" fill="#FFFFFF" fill-opacity="0.56"/>
+    <circle cx="-16" cy="-80" r="9" fill="#FFFFFF" fill-opacity="0.65"/>
+  </g>
+  <!-- Crosshair & Star Pop Burst -->
+  <g transform="translate(268, 224)">
+    <circle r="54" fill="#F97316" fill-opacity="0.22" stroke="#FFFFFF" stroke-width="10"/>
+    <circle r="34" fill="none" stroke="#FACC15" stroke-width="5"/>
+    <line x1="-74" y1="0" x2="-38" y2="0" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    <line x1="38" y1="0" x2="74" y2="0" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    <line x1="0" y1="-74" x2="0" y2="-38" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    <line x1="0" y1="38" x2="0" y2="74" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    <polygon points="0,-24 7,-7 24,0 7,7 0,24 -7,7 -24,0 -7,-7" fill="#FEF08A"/>
+  </g>
+  <!-- Sparkles -->
+  <polygon points="392,126 398,144 416,150 398,156 392,174 386,156 368,150 386,144" fill="#FEF08A"/>
+  <circle cx="348" cy="112" r="9" fill="#FFFFFF"/>
+  <circle cx="430" cy="176" r="8" fill="#FDBA74"/>
+</svg>
